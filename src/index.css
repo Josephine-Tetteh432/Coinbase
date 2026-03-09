@@ -1,0 +1,42 @@
+@import "tailwindcss";
+
+/* ── Coinbase Text ── */
+@font-face {
+    font-family: 'CoinbaseText';
+    src: url('./assets/fonts/Coinbase-Text/Coinbase_Text-Regular-web-1.32.woff2') format('woff2');
+    font-weight: 400;
+    font-style: normal;
+}
+@font-face {
+    font-family: 'CoinbaseText';
+    src: url('./assets/fonts/Coinbase-Text/Coinbase_Text-Bold-web-1.32.woff2') format('woff2');
+    font-weight: 700;
+    font-style: normal;
+}
+@font-face {
+    font-family: 'CoinbaseText';
+    src: url('./assets/fonts/Coinbase-Text/Coinbase_Text-Medium-web-1.32.woff2') format('woff2');
+    font-weight: 500;
+    font-style: normal;
+}
+@font-face {
+    font-family: 'CoinbaseText';
+    src: url('./assets/fonts/Coinbase-Text/Coinbase_Text-Light-web-1.32.woff2') format('woff2');
+    font-weight: 300;
+    font-style: normal;
+}
+
+@theme {
+    --color-coinbase-blue: #0052FF;
+    --font-coinbase: 'CoinbaseText', sans-serif;
+}
+
+* {
+    font-family: 'CoinbaseText', sans-serif;
+}
+
+body {
+    min-height: 100vh;
+    background-color: #ffffff;
+    color: #111827;
+}
